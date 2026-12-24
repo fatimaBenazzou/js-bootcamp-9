@@ -1,0 +1,73 @@
+/** Type selector */
+h1 {
+  color: crimson;
+  font-family: "Shadows Into Light", cursive;
+  text-align: center;
+}
+
+p {
+  color: darkcyan;
+  font-size: xx-large;
+}
+
+p {
+  color: deeppink;
+  text-align: justify;
+  background: radial-gradient(circle, red, blue, yellow);
+}
+
+/** Class selector */
+.green {
+  color: greenyellow;
+  font-size: small;
+}
+
+/** ID selector */
+#hero {
+  color: indigo;
+}
+
+#greenp {
+  color: yellow;
+  font-style: italic;
+}
+
+/** Group selector */
+h1,
+span,
+#greenp,
+.green {
+  font-weight: bolder;
+}
+
+/** Universal  */
+* {
+  /* text-decoration: underline; */
+}
+
+h1:hover {
+  font-size: xx-small;
+  color: blue;
+}
+
+a {
+  text-decoration: none;
+  color: crimson;
+  font-weight: 900;
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  text-shadow: 2px 2px 5px rgba(18, 87, 217, 0.3);
+}
+
+a:hover {
+  color: #ff010181;
+  font-size: 18px;
+}
+
+body {
+  background-color: rgb(216, 211, 211);
+  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4XKQr-Q0xXRUZJ-ynUKNErOsnBBR9N3jRc_xkAL71WA&s=10");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
