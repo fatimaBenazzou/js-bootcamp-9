@@ -1,0 +1,48 @@
+#hero {
+  background-color: var(--color-band);
+}
+
+#hero .container {
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+  padding-top: 1.5rem;
+  padding-bottom: 2rem;
+}
+
+#hero .top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 4rem;
+}
+
+#hero h1 {
+  max-width: 700px;
+  font-size: clamp(2.5rem, 6vw, 5.7rem);
+  line-height: 1.05;
+}
+
+#hero .intro {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap);
+  width: 400px;
+  font-size: 1.25rem;
+}
+
+#hero .actions {
+  display: flex;
+  gap: 12px;
+  font-size: 1rem;
+  flex-wrap: wrap;
+}
+
+#hero img {
+  width: 100%;
+  min-height: 0;
+  border-radius: var(--radius);
+  object-fit: cover;
+  width: 1280px;
+  flex: 1;
+}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#E8D5C4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#D4C4B0;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#grad1)"/>
+  <circle cx="200" cy="150" r="40" fill="#FFAD4C" opacity="0.3"/>
+  <rect x="100" y="200" width="200" height="150" fill="#FDF1E2" rx="8"/>
+  <text x="200" y="360" font-family="Roboto, Arial" font-size="16" text-anchor="middle" fill="#999">Bedroom</text>
+</svg>

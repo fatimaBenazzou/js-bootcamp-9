@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F5E6D3;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E8D5C4;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#grad2)"/>
+  <rect x="80" y="140" width="240" height="160" fill="#FDF1E2" rx="8"/>
+  <rect x="100" y="160" width="200" height="120" fill="#F9F6F1" rx="4"/>
+  <circle cx="320" cy="280" r="30" fill="#FFAD4C" opacity="0.2"/>
+  <text x="200" y="360" font-family="Roboto, Arial" font-size="16" text-anchor="middle" fill="#999">Office</text>
+</svg>

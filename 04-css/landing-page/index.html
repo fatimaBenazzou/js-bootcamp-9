@@ -13,11 +13,14 @@
     <!--  -->
     <link rel="stylesheet" href="css/reset.css" />
     <link rel="stylesheet" href="css/root.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/navbar.css" />
+    <link rel="stylesheet" href="css/hero.css" />
   </head>
   <body>
     <!-- navbar -->
     <header>
-      <nav>
+      <nav class="container">
         <!-- logo -->
         <a href="#home" class="logo">APJ <span>Furniture</span></a>
         <!-- navigation -->
@@ -29,7 +32,7 @@
 
         <!-- actions -->
         <div class="actions">
-          <button>Cart (<span>0</span> )</button>
+          <button class="btn btn-outline">Cart (<span>0</span> )</button>
         </div>
       </nav>
     </header>
@@ -37,7 +40,30 @@
     <!-- main content -->
     <main id="home">
       <!-- Hero section -->
-      <section id="hero"></section>
+      <section id="hero">
+        <div class="container">
+          <!-- title -->
+          <div class="top">
+            <h1>Furniture that fits your room</h1>
+            <!--  -->
+            <div class="intro">
+              <p>
+                Sofas, chairs, lamps and beds from Rp&nbsp;210.000, each listed
+                with its size.
+              </p>
+              <div class="actions">
+                <a class="btn btn-primary" href="#shop">Shop furniture</a>
+                <a class="btn btn-outline" href="#plan">Plan my room</a>
+              </div>
+            </div>
+          </div>
+          <!-- figure -->
+          <img
+            src="images/hero-main.webp"
+            alt="Living room with a blue corner sofa, a rattan chair and tall windows"
+          />
+        </div>
+      </section>
 
       <!-- shop section -->
       <section id="shop"></section>
@@ -46,10 +72,10 @@
       <section id="rooms"></section>
 
       <!-- room planning section -->
-      <section id="plan"></section>
+      <section class="section-dark" id="plan"></section>
     </main>
 
     <!-- footer -->
-    <footer></footer>
+    <footer class="section-dark"></footer>
   </body>
 </html>
