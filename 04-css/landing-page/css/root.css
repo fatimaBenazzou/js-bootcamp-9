@@ -1,0 +1,31 @@
+/* Design Tokens */
+:root {
+  /* colors */
+  --color-band: #efe5d6;
+  --color-surface: #fffdf9;
+  --color-soft: #f6f0e6;
+  --color-tile: #f1e9dc;
+  --color-primary: #a94a28;
+  --color-primary-dark: #8f3d20;
+  --color-secondary: #33241d;
+  --color-base: #251c17;
+  --color-base-muted: #8a847a;
+  --color-line: #d8ccbb;
+  --color-neutral: #ffffff;
+  --color-error: #ff8a75;
+
+  /* fonts */
+  --font-head: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-body: "Figtree", system-ui, sans-serif;
+
+  /* Shapes and spacing */
+  --radius: 10px;
+  --radius-lg: 14px;
+  --page-padding: 80px;
+  --section-space: 56px;
+  --gap: 24px;
+  --header-height: 72px;
+
+  /* One speed for every hover effect */
+  --transition: 0.2s ease;
+}
