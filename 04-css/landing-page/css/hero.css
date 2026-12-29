@@ -39,10 +39,9 @@
 }
 
 #hero img {
+  flex: 1;
   width: 100%;
   min-height: 0;
-  border-radius: var(--radius);
   object-fit: cover;
-  width: 1280px;
-  flex: 1;
+  border-radius: var(--radius);
 }
