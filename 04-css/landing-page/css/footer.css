@@ -1,0 +1,45 @@
+footer {
+  padding-bottom: 2rem;
+}
+
+footer .top {
+  display: flex;
+  justify-content: space-between;
+  gap: 4rem;
+}
+
+footer .top p {
+  margin-top: 8px;
+}
+
+footer .columns {
+  display: flex;
+  gap: 6rem;
+}
+
+footer .columns h3 {
+  font-weight: 600;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+footer ul {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+footer li a:hover {
+  text-decoration: underline;
+}
+
+footer .copy {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 3rem;
+  border-top: 1px solid rgb(246, 240, 230, 0.5);
+  padding-top: 1.5rem;
+  font-size: 0.9rem;
+}
