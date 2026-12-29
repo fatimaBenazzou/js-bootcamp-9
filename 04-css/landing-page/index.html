@@ -69,83 +69,85 @@
       </section>
 
       <!-- shop section -->
-      <section id="shop" class="container">
-        <!-- heading -->
-        <div class="heading">
-          <h2>Shop Furniture</h2>
-          <p>4 pieces</p>
-        </div>
-        <!-- filters -->
-        <div>
-          <!-- tabs -->
-          <ul class="tabs">
-            <li class="tab">All</li>
-            <li class="tab">Seating</li>
-            <li class="tab">Chairs</li>
-            <li class="tab">Lamps</li>
-            <li class="tab">Beds</li>
+      <section id="shop">
+        <div class="container">
+          <!-- heading -->
+          <div class="heading">
+            <h2>Shop Furniture</h2>
+            <p>4 pieces</p>
+          </div>
+          <!-- filters -->
+          <div class="tools">
+            <!-- tabs -->
+            <ul class="tabs">
+              <li class="tab active">All</li>
+              <li class="tab">Seating</li>
+              <li class="tab">Chairs</li>
+              <li class="tab">Lamps</li>
+              <li class="tab">Beds</li>
+            </ul>
+
+            <!-- dropdowns -->
+            <div class="field">
+              <label for="width">Free wall width (cm)</label>
+              <input
+                id="width"
+                type="number"
+                min="30"
+                max="600"
+                placeholder="Any"
+              />
+            </div>
+            <div class="field">
+              <label for="sort">Sort by</label>
+              <select id="sort">
+                <option value="featured">Featured</option>
+                <option value="low">Price, low to high</option>
+                <option value="high">Price, high to low</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- products -->
+          <ul id="products-grid">
+            <li class="card">
+              <div class="photo"><img src="images/sofa.webp" alt="" /></div>
+              <h3>Glossy Cube armchair</h3>
+              <p class="description">
+                <span>72 W × 70 D × 78 H cm</span>
+                <span class="price">Rp 400.000</span>
+              </p>
+              <button class="btn btn-primary">Add to cart</button>
+            </li>
+            <li class="card">
+              <div class="photo"><img src="images/sofa.webp" alt="" /></div>
+              <h3>Glossy Cube armchair</h3>
+              <p class="description">
+                <span>72 W × 70 D × 78 H cm</span>
+                <span class="price">Rp 400.000</span>
+              </p>
+              <button class="btn btn-primary">Add to cart</button>
+            </li>
+            <li class="card">
+              <div class="photo"><img src="images/sofa.webp" alt="" /></div>
+              <h3>Glossy Cube armchair</h3>
+              <p class="description">
+                <span>72 W × 70 D × 78 H cm</span>
+                <span class="price">Rp 400.000</span>
+              </p>
+              <button class="btn btn-primary">Add to cart</button>
+            </li>
+            <li class="card">
+              <div class="photo"><img src="images/sofa.webp" alt="" /></div>
+              <h3>Glossy Cube armchair</h3>
+              <p class="description">
+                <span>72 W × 70 D × 78 H cm</span>
+                <span class="price">Rp 400.000</span>
+              </p>
+              <button class="btn btn-primary">Add to cart</button>
+            </li>
           </ul>
-
-          <!-- dropdowns -->
-          <div class="field">
-            <label for="width">Free wall width (cm)</label>
-            <input
-              id="width"
-              type="number"
-              min="30"
-              max="600"
-              placeholder="Any"
-            />
-          </div>
-          <div class="field">
-            <label for="sort">Sort by</label>
-            <select id="sort">
-              <option value="featured">Featured</option>
-              <option value="low">Price, low to high</option>
-              <option value="high">Price, high to low</option>
-            </select>
-          </div>
         </div>
-
-        <!-- products -->
-        <ul id="products-grid">
-          <li class="card">
-            <div class="photo"><img src="images/sofa.webp" alt="" /></div>
-            <h3>Glossy Cube armchair</h3>
-            <p class="description">
-              <span>72 W × 70 D × 78 H cm</span>
-              <span class="price">Rp 400.000</span>
-            </p>
-            <button class="btn btn-primary">Add to cart</button>
-          </li>
-          <li class="card">
-            <div class="photo"><img src="images/sofa.webp" alt="" /></div>
-            <h3>Glossy Cube armchair</h3>
-            <p class="description">
-              <span>72 W × 70 D × 78 H cm</span>
-              <span class="price">Rp 400.000</span>
-            </p>
-            <button class="btn btn-primary">Add to cart</button>
-          </li>
-          <li class="card">
-            <div class="photo"><img src="images/sofa.webp" alt="" /></div>
-            <h3>Glossy Cube armchair</h3>
-            <p class="description">
-              <span>72 W × 70 D × 78 H cm</span>
-              <span class="price">Rp 400.000</span>
-            </p>
-            <button class="btn btn-primary">Add to cart</button>
-          </li>
-          <li class="card">
-            <div class="photo"><img src="images/sofa.webp" alt="" /></div>
-            <h3>Glossy Cube armchair</h3>
-            <p class="description">
-              <span>72 W × 70 D × 78 H cm</span>
-              <span class="price">Rp 400.000</span>
-            </p>
-            <button class="btn btn-primary">Add to cart</button>
-          </li>
-        </ul>
       </section>
 
       <!-- rooms section -->

@@ -1,0 +1,105 @@
+#shop {
+  background-color: var(--color-surface);
+  padding-top: var(--page-padding);
+  padding-bottom: var(--page-padding);
+}
+
+#shop .heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: var(--gap);
+  margin-bottom: 2rem;
+}
+
+#shop .heading p {
+  color: var(--color-base-muted);
+  font-size: 1rem;
+}
+
+/* filters */
+#shop .tools {
+  display: flex;
+  align-items: flex-end;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+#shop .tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-right: auto;
+}
+
+#shop .tab {
+  min-height: 48px;
+  padding: 0 18px;
+  border: 1px solid var(--color-line);
+  border-radius: 99px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+}
+
+#shop .tab:hover,
+#shop .tab.active {
+  cursor: pointer;
+  background-color: var(--color-primary);
+  color: var(--color-soft);
+}
+
+/* dropdowns */
+#shop .field {
+  width: 200px;
+}
+
+/* products */
+#shop #products-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--gap);
+  margin-top: 2rem;
+}
+
+#shop .card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+#shop .photo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 360px;
+  padding: 16px;
+  background-color: var(--color-tile);
+  border-radius: var(--radius);
+}
+
+#shop .photo img {
+  max-height: 300px;
+  width: auto;
+  transition: transform var(--transition);
+}
+#shop .card:hover img {
+  transform: scale(1.1);
+}
+
+#shop .card .description {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9rem;
+  color: var(--color-base-muted);
+  margin-bottom: 8px;
+}
+
+#shop .card .price {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-base);
+}
