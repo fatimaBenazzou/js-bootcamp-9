@@ -59,3 +59,15 @@ h2 {
 h3 {
   font-size: 1.25rem;
 }
+
+/* REsponsive */
+@media (max-width: 1200px) {
+  :root {
+    --page-padding: 32px;
+  }
+}
+@media (max-width: 600px) {
+  :root {
+    --page-padding: 20px;
+  }
+}
