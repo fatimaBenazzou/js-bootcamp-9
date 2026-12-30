@@ -45,3 +45,24 @@
   object-fit: cover;
   border-radius: var(--radius);
 }
+
+/* responsive */
+
+@media (max-width: 900px) {
+  #hero .container {
+    gap: var(--gap);
+    height: auto;
+  }
+  #hero .top {
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--gap);
+  }
+  #hero .intro {
+    width: auto;
+  }
+  #hero img {
+    flex: none;
+    height: 400px;
+  }
+}
