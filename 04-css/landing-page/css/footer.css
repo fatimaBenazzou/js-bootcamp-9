@@ -43,3 +43,15 @@ footer .copy {
   padding-top: 1.5rem;
   font-size: 0.9rem;
 }
+
+@media (max-width: 900px) {
+  footer .top {
+    flex-direction: column;
+    gap: 32px;
+  }
+
+  footer .columns {
+    flex-wrap: wrap;
+    gap: 40px;
+  }
+}
