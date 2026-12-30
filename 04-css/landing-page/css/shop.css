@@ -103,3 +103,20 @@
   font-weight: 700;
   color: var(--color-base);
 }
+
+/* responsive  */
+@media (max-width: 1100px) {
+  #shop #products-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 678px) {
+  #shop #products-grid {
+    grid-template-columns: 1fr;
+  }
+
+  #shop .field {
+    width: 100%;
+  }
+}
